@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "filters": [
+    {
+      "type": "frame-png",
+      "path": "frames/gold-frame.png",
+      "name": "Gold Frame",
+      "sha256": "4438d6e7fa95af75d86c8c49d5b1396ef5e5fb91745842851ad1f262086da704"
+    },
+    {
+      "type": "face-2d",
+      "path": "face-2d/forehead/pig-ears.png",
+      "name": "Pig Ears",
+      "sha256": "24d0327e2d6a964a20bc5bcb485b00bb4249d5c2f7c0fffc71df3ef606f2c861"
+    },
+    {
+      "type": "face-2d",
+      "path": "face-2d/eyes/pig-face.png",
+      "name": "Pig Face",
+      "sha256": "afa56821d1c294301d85a30ae507cfc961a7cb751a2b7a30b1473b293cc69960"
+    },
+    {
+      "type": "face-2d",
+      "path": "face-2d/nose/pig-nose.png",
+      "name": "Pig Nose",
+      "sha256": "3cc5c0bc49dffc1a707064aa89b571bdeb06cd61140ad8c810651467ebc32743"
+    }
+  ]
+}
