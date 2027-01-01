@@ -13,4 +13,4 @@ Create **public** repository `juy312/PortalCamera-Filters`, branch `main`, and u
 Use lowercase extensions, ASCII filenames, 8 MiB max, 4096px max dimensions. 1920×1080 for landscape full-screen images; 1080×1920 for portrait design. The renderer crops to cover; keep decorations inside safe margins. For faces use a transparent canvas around the artwork, centered. The engine applies each sticker to the detected face list. Tested on builds only, not on Portal hardware. The app caches catalog and previously downloaded images, subject to 64 MiB cache limit; a new image needs connectivity at least once. Frames, Places and Faces 2D are the supported data formats. 3D/animated/LUT are reserved interfaces only; native built-in animated/3D effects remain available. No separate Jeeliz interface.
 
 ## Pig filters
-Pig Nose and Pig Ears attach to separate landmarks. Pig Face is an optional combined PNG with fixed spacing; check alignment on the device.
+Pig Face combines the ears and nose in a single PNG with fixed spacing; check alignment on the device.
