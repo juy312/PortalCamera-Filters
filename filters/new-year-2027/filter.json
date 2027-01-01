@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "name": "New Year 2027",
+  "icon": "🎉",
+  "layers": [
+    {"kind":"image","file":"headband.png","anchor":"forehead","width":3.5,"y":-0.05,"unmirror":true},
+    {"kind":"sparkles","anchor":"forehead","width":2.3,"y":-0.4,"color":"#FFD45A","count":6,"animation":"pulse"},
+    {"kind":"blush","anchor":"eyes","trigger":"smile","threshold":0.36,"width":1.9,"color":"#FF8DA4","animation":"pop"},
+    {"kind":"confetti","anchor":"forehead","trigger":"smile","threshold":0.36,"width":3.4,"count":18,"animation":"burst","duration":1600},
+    {"kind":"fireworks","anchor":"screen","trigger":"group-smile","threshold":0.36,"width":0.20,"count":20,"animation":"burst","duration":1800}
+  ]
+}

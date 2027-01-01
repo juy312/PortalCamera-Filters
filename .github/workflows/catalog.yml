@@ -2,7 +2,7 @@ name: Update filter catalog
 on:
   push:
     branches: [main]
-    paths: ['frames/**', 'places/**', 'color/**', 'face-2d/**', 'face-3d/**', 'animated/**', 'scripts/catalog.py', '.github/workflows/catalog.yml']
+    paths: ['frames/**', 'places/**', 'color/**', 'face-2d/**', 'face-3d/**', 'animated/**', 'filters/**', 'scripts/catalog.py', '.github/workflows/catalog.yml']
   workflow_dispatch:
 permissions:
   contents: write

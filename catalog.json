@@ -18,6 +18,68 @@
       "path": "face-2d/eyes/pig-face.png",
       "name": "Pig Face",
       "sha256": "afa56821d1c294301d85a30ae507cfc961a7cb751a2b7a30b1473b293cc69960"
+    },
+    {
+      "type": "ar-2d",
+      "path": "filters/new-year-2027/filter.json",
+      "name": "New Year 2027",
+      "sha256": "928f6962a85f5a92fde73622913fc8811aac7edc51a182c96a2795a2f0de09e9",
+      "spec": {
+        "schema": 1,
+        "name": "New Year 2027",
+        "icon": "🎉",
+        "layers": [
+          {
+            "kind": "image",
+            "file": "headband.png",
+            "anchor": "forehead",
+            "width": 3.5,
+            "y": -0.05,
+            "unmirror": true
+          },
+          {
+            "kind": "sparkles",
+            "anchor": "forehead",
+            "width": 2.3,
+            "y": -0.4,
+            "color": "#FFD45A",
+            "count": 6,
+            "animation": "pulse"
+          },
+          {
+            "kind": "blush",
+            "anchor": "eyes",
+            "trigger": "smile",
+            "threshold": 0.36,
+            "width": 1.9,
+            "color": "#FF8DA4",
+            "animation": "pop"
+          },
+          {
+            "kind": "confetti",
+            "anchor": "forehead",
+            "trigger": "smile",
+            "threshold": 0.36,
+            "width": 3.4,
+            "count": 18,
+            "animation": "burst",
+            "duration": 1600
+          },
+          {
+            "kind": "fireworks",
+            "anchor": "screen",
+            "trigger": "group-smile",
+            "threshold": 0.36,
+            "width": 0.2,
+            "count": 20,
+            "animation": "burst",
+            "duration": 1800
+          }
+        ]
+      },
+      "assets": {
+        "headband.png": "c55bc82b52e1188d4a8fd20e81b141dd1ee7afa77863942b5166442b5aa33f96"
+      }
     }
   ]
 }
