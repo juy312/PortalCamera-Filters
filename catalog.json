@@ -12,6 +12,12 @@
       "path": "face-2d/eyes/pig-face.png",
       "name": "Pig Face",
       "sha256": "afa56821d1c294301d85a30ae507cfc961a7cb751a2b7a30b1473b293cc69960"
+    },
+    {
+      "type": "face-2d",
+      "path": "face-2d/forehead/new-year-2027.png",
+      "name": "New Year 2027",
+      "sha256": "c55bc82b52e1188d4a8fd20e81b141dd1ee7afa77863942b5166442b5aa33f96"
     }
   ]
 }
